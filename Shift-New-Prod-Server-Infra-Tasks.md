@@ -6,5 +6,8 @@ chmod 600 /swap
 mkswap /swap
 swapon /swap
 ```
+
 Add the following to /etc/fstab
-`/swap	                swap            swap defaults 0 0`
+```
+/swap	                swap            swap defaults 0 0
+```
