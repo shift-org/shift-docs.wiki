@@ -12,3 +12,7 @@ Add the following to /etc/fstab
 ```
 /swap	                swap            swap defaults 0 0
 ```
+
+## Packages
+
+TODO: add list of desired packges to install
