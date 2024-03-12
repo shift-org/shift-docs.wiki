@@ -16,3 +16,10 @@ Add the following to /etc/fstab
 ## Packages
 
 TODO: add list of desired packges to install
+
+## Backups
+
+Our backup s3 bucket is shift2bikes-backups-us-west-2, and contains regular backups of our eventimages and database files.
+Or at least, it will, once https://github.com/shift-org/shift-docs/issues/619 is completed.
+
+
